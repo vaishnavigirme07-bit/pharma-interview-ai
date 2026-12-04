@@ -1,5 +1,18 @@
 {
-  "generated_at": "2026-12-04T10:32:11.324579+00:00",
-  "total_jobs": 0,
-  "jobs": []
+  "generated_at": "2026-12-04T19:37:40.044435+00:00",
+  "total_jobs": 1,
+  "jobs": [
+    {
+      "company": "GSK",
+      "title": "Senior Platform Engineer",
+      "location": "Bengaluru Luxor North Tower",
+      "posted_on": "Posted Today",
+      "req_id": "452575",
+      "apply_url": "https://gsk.wd5.myworkdayjobs.com/GSKCareers/job/Bengaluru-Luxor-North-Tower/Senior-Platform-Engineer_452575",
+      "category": "Other",
+      "experience_level": "Senior",
+      "type": "Other",
+      "source": "Workday (direct)"
+    }
+  ]
 }
