@@ -1,43 +1,7 @@
 {
-  "generated_at": "2026-12-06T09:59:30.857705+00:00",
-  "total_jobs": 8,
+  "generated_at": "2026-12-06T18:39:49.077723+00:00",
+  "total_jobs": 5,
   "jobs": [
-    {
-      "company": "GSK",
-      "title": "Principal Engineer, Data, Knowledge & Agentic AI Engineering",
-      "location": "Hyderabad Wework Krishe Emerald",
-      "posted_on": "Posted Yesterday",
-      "req_id": "450789",
-      "apply_url": "https://gsk.wd5.myworkdayjobs.com/GSKCareers/job/Hyderabad-Wework-Krishe-Emerald/Principal-Engineer--Data---Agentic-AI-Engineering_450789",
-      "category": "Other",
-      "experience_level": "Senior",
-      "type": "Other",
-      "source": "Workday (direct)"
-    },
-    {
-      "company": "GSK",
-      "title": "Senior Platform Engineer",
-      "location": "Bengaluru Luxor North Tower",
-      "posted_on": "Posted 2 Days Ago",
-      "req_id": "452575",
-      "apply_url": "https://gsk.wd5.myworkdayjobs.com/GSKCareers/job/Bengaluru-Luxor-North-Tower/Senior-Platform-Engineer_452575",
-      "category": "Other",
-      "experience_level": "Senior",
-      "type": "Other",
-      "source": "Workday (direct)"
-    },
-    {
-      "company": "GSK",
-      "title": "Senior Lead, Forward Deployed Engineer",
-      "location": "Bengaluru Luxor North Tower",
-      "posted_on": "Posted 2 Days Ago",
-      "req_id": "450767",
-      "apply_url": "https://gsk.wd5.myworkdayjobs.com/GSKCareers/job/Bengaluru-Luxor-North-Tower/Senior-Lead--Forward-Deployed-Engineer_450767",
-      "category": "Other",
-      "experience_level": "Senior",
-      "type": "Other",
-      "source": "Workday (direct)"
-    },
     {
       "company": "Syneos Health",
       "title": "AI Security Architect, Sr. Director",
