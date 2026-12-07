@@ -1,7 +1,31 @@
 {
-  "generated_at": "2026-12-06T18:39:49.077723+00:00",
-  "total_jobs": 5,
+  "generated_at": "2026-12-07T01:01:29.605887+00:00",
+  "total_jobs": 7,
   "jobs": [
+    {
+      "company": "Syneos Health",
+      "title": "Accounts Receivable Coordinator I",
+      "location": "IND-Gurugram",
+      "posted_on": "Posted Today",
+      "req_id": "25113500",
+      "apply_url": "https://syneoshealth.wd12.myworkdayjobs.com/Syneos_Health_External_Site/job/IND-Gurugram/Accounts-Receivable-Coordinator-I_25113500",
+      "category": "Other",
+      "experience_level": "Not specified",
+      "type": "Other",
+      "source": "Workday (direct)"
+    },
+    {
+      "company": "Syneos Health",
+      "title": "Accounts Payable Coord I",
+      "location": "IND-Gurugram",
+      "posted_on": "Posted Today",
+      "req_id": "25113498",
+      "apply_url": "https://syneoshealth.wd12.myworkdayjobs.com/Syneos_Health_External_Site/job/IND-Gurugram/Accounts-Payable-Coord-I_25113498",
+      "category": "Other",
+      "experience_level": "Not specified",
+      "type": "Other",
+      "source": "Workday (direct)"
+    },
     {
       "company": "Syneos Health",
       "title": "AI Security Architect, Sr. Director",
