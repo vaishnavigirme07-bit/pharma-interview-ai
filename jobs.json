@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-07T11:05:52.299101+00:00",
-  "total_jobs": 7,
+  "generated_at": "2026-12-08T01:28:17.465868+00:00",
+  "total_jobs": 5,
   "jobs": [
     {
       "company": "Syneos Health",
@@ -59,30 +59,6 @@
       "apply_url": "https://syneoshealth.wd12.myworkdayjobs.com/Syneos_Health_External_Site/job/IND-Hyderabad-Hybrid/Quality---Test-Architect--Product-and-AI-Systems_25113529",
       "category": "Other",
       "experience_level": "Not specified",
-      "type": "Other",
-      "source": "Workday (direct)"
-    },
-    {
-      "company": "Syneos Health",
-      "title": "Senior Cybersecurity Engineer – Exposure Management",
-      "location": "IND-Hyderabad-Hybrid",
-      "posted_on": "Posted 3 Days Ago",
-      "req_id": "25112750",
-      "apply_url": "https://syneoshealth.wd12.myworkdayjobs.com/Syneos_Health_External_Site/job/IND-Hyderabad-Hybrid/Senior-Cybersecurity-Engineer---Security-Engineering_25112750",
-      "category": "Other",
-      "experience_level": "Senior",
-      "type": "Other",
-      "source": "Workday (direct)"
-    },
-    {
-      "company": "Syneos Health",
-      "title": "Principal Security Engineer",
-      "location": "IND-Hyderabad-Hybrid",
-      "posted_on": "Posted 3 Days Ago",
-      "req_id": "25110720",
-      "apply_url": "https://syneoshealth.wd12.myworkdayjobs.com/Syneos_Health_External_Site/job/IND-Hyderabad-Hybrid/Principal-Security-Ops-Analyst_25110720",
-      "category": "Other",
-      "experience_level": "Senior",
       "type": "Other",
       "source": "Workday (direct)"
     }
