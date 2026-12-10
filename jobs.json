@@ -1,7 +1,19 @@
 {
-  "generated_at": "2026-12-09T10:40:37.287238+00:00",
+  "generated_at": "2026-12-10T01:19:53.509193+00:00",
   "total_jobs": 3,
   "jobs": [
+    {
+      "company": "Syneos Health",
+      "title": "Information Security Governance & Risk Leader",
+      "location": "IND-Hyderabad-Hybrid",
+      "posted_on": "Posted Today",
+      "req_id": "25115017",
+      "apply_url": "https://syneoshealth.wd12.myworkdayjobs.com/Syneos_Health_External_Site/job/IND-Hyderabad-Hybrid/Information-Security-Governance---Risk-Leader_25115017",
+      "category": "Other",
+      "experience_level": "Senior",
+      "type": "Other",
+      "source": "Workday (direct)"
+    },
     {
       "company": "Syneos Health",
       "title": "Associate Director - HR Shared Services",
@@ -23,18 +35,6 @@
       "apply_url": "https://syneoshealth.wd12.myworkdayjobs.com/Syneos_Health_External_Site/job/IND-Hyderabad-Hybrid/Senior-Project-Associate--3rd-Shift---8-PM-to-5-AM-IST-_25111191",
       "category": "Other",
       "experience_level": "Senior",
-      "type": "Other",
-      "source": "Workday (direct)"
-    },
-    {
-      "company": "Labcorp",
-      "title": "Manager, Data Management",
-      "location": "Bengaluru India",
-      "posted_on": "Posted Today",
-      "req_id": "2636573",
-      "apply_url": "https://labcorp.wd1.myworkdayjobs.com/External/job/Bengaluru-India/Manager--Data-Management_2636573",
-      "category": "Medical Writing & QA",
-      "experience_level": "Leadership (Manager+)",
       "type": "Other",
       "source": "Workday (direct)"
     }
