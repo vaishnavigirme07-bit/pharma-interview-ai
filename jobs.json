@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-11T08:21:24.391080+00:00",
-  "total_jobs": 2,
+  "generated_at": "2026-12-12T02:13:59.018886+00:00",
+  "total_jobs": 3,
   "jobs": [
     {
       "company": "Syneos Health",
-      "title": "Engineer (AI) - Hyderabad",
-      "location": "IND-Hyderabad-Hybrid",
-      "posted_on": "Posted Yesterday",
-      "req_id": "25115501",
-      "apply_url": "https://syneoshealth.wd12.myworkdayjobs.com/Syneos_Health_External_Site/job/IND-Hyderabad-Hybrid/Engineer--AI----Hyderabad_25115501",
+      "title": "Accounts Receivable Coord I",
+      "location": "IND-Gurugram",
+      "posted_on": "Posted Today",
+      "req_id": "25110978",
+      "apply_url": "https://syneoshealth.wd12.myworkdayjobs.com/Syneos_Health_External_Site/job/IND-Gurugram/Accounts-Receivable-Coord-I_25110978",
       "category": "Other",
       "experience_level": "Not specified",
       "type": "Other",
@@ -16,13 +16,25 @@
     },
     {
       "company": "Syneos Health",
-      "title": "Information Security Governance & Risk Leader",
+      "title": "Principal Engineer Cloud Automation and Standards",
       "location": "IND-Hyderabad-Hybrid",
-      "posted_on": "Posted 2 Days Ago",
-      "req_id": "25115017",
-      "apply_url": "https://syneoshealth.wd12.myworkdayjobs.com/Syneos_Health_External_Site/job/IND-Hyderabad-Hybrid/Information-Security-Governance---Risk-Leader_25115017",
+      "posted_on": "Posted Today",
+      "req_id": "25105914",
+      "apply_url": "https://syneoshealth.wd12.myworkdayjobs.com/Syneos_Health_External_Site/job/IND-Hyderabad-Hybrid/Principal-Engineer_25105914",
       "category": "Other",
       "experience_level": "Senior",
+      "type": "Other",
+      "source": "Workday (direct)"
+    },
+    {
+      "company": "Syneos Health",
+      "title": "Clinical Support Specialist - Site Contracts Dedicated (2nd Shift - 2 PM to 11 PM IST)",
+      "location": "IND-Hyderabad",
+      "posted_on": "Posted Today",
+      "req_id": "25110009",
+      "apply_url": "https://syneoshealth.wd12.myworkdayjobs.com/Syneos_Health_External_Site/job/IND-Hyderabad/Clinical-Support-Specialist---Site-Contracts-Dedicated--2nd-Shift---2-PM-to-11-PM-IST-_25110009",
+      "category": "Other",
+      "experience_level": "Mid-level",
       "type": "Other",
       "source": "Workday (direct)"
     }
