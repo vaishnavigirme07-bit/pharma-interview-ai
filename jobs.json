@@ -1,7 +1,19 @@
 {
-  "generated_at": "2026-12-17T17:06:37.940497+00:00",
+  "generated_at": "2026-12-17T21:51:42.825344+00:00",
   "total_jobs": 3,
   "jobs": [
+    {
+      "company": "Syneos Health",
+      "title": "HR Advisor I",
+      "location": "IND-Hyderabad-Hybrid",
+      "posted_on": "Posted Today",
+      "req_id": "25114949",
+      "apply_url": "https://syneoshealth.wd12.myworkdayjobs.com/Syneos_Health_External_Site/job/IND-Hyderabad-Hybrid/HR-Advisor-I_25114949-1",
+      "category": "Other",
+      "experience_level": "Not specified",
+      "type": "Other",
+      "source": "Workday (direct)"
+    },
     {
       "company": "Syneos Health",
       "title": "Applied AI Architect Director",
@@ -21,18 +33,6 @@
       "posted_on": "Posted Yesterday",
       "req_id": "25115096",
       "apply_url": "https://syneoshealth.wd12.myworkdayjobs.com/Syneos_Health_External_Site/job/IND-Hyderabad-Hybrid/Sr-HR-Business-Delivery-Specialist_25115096",
-      "category": "Other",
-      "experience_level": "Senior",
-      "type": "Other",
-      "source": "Workday (direct)"
-    },
-    {
-      "company": "Syneos Health",
-      "title": "Sr Accounts Receivable Specialist",
-      "location": "IND-Gurugram",
-      "posted_on": "Posted Yesterday",
-      "req_id": "25107529",
-      "apply_url": "https://syneoshealth.wd12.myworkdayjobs.com/Syneos_Health_External_Site/job/IND-Gurugram/Sr-Accounts-Receivable-Specialist_25107529-1",
       "category": "Other",
       "experience_level": "Senior",
       "type": "Other",
