@@ -1,7 +1,19 @@
 {
-  "generated_at": "2026-12-18T01:15:58.926177+00:00",
-  "total_jobs": 3,
+  "generated_at": "2026-12-18T07:50:48.181426+00:00",
+  "total_jobs": 4,
   "jobs": [
+    {
+      "company": "Syneos Health",
+      "title": "Senior Full Stack Software Developer",
+      "location": "IND-Hyderabad-Hybrid",
+      "posted_on": "Posted Today",
+      "req_id": "25107763",
+      "apply_url": "https://syneoshealth.wd12.myworkdayjobs.com/Syneos_Health_External_Site/job/IND-Hyderabad-Hybrid/Junior-Full-Stack-Software-Developer_25107763",
+      "category": "IT / Systems / Analyst",
+      "experience_level": "Senior",
+      "type": "Other",
+      "source": "Workday (direct)"
+    },
     {
       "company": "Syneos Health",
       "title": "HR Advisor I",
