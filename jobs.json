@@ -1,16 +1,28 @@
 {
-  "generated_at": "2026-12-19T15:42:52.966204+00:00",
-  "total_jobs": 7,
+  "generated_at": "2026-12-19T19:35:15.635531+00:00",
+  "total_jobs": 8,
   "jobs": [
     {
-      "company": "Fortrea",
-      "title": "Project Financial Analyst 1",
-      "location": "Bangalore",
-      "posted_on": "Posted Today",
-      "req_id": "265168",
-      "apply_url": "https://fortrea.wd1.myworkdayjobs.com/Fortrea/job/Bangalore/Project-Financial-Analyst-1_265168",
+      "company": "Gilead Sciences",
+      "title": "Data Architect",
+      "location": "India - Bengaluru",
+      "posted_on": "Posted Yesterday",
+      "req_id": "R0056755",
+      "apply_url": "https://gilead.wd1.myworkdayjobs.com/gileadcareers/job/India---Bengaluru/Commercial-Data-Architect_R0056755",
       "category": "Other",
-      "experience_level": "Mid-level",
+      "experience_level": "Not specified",
+      "type": "Other",
+      "source": "Workday (direct)"
+    },
+    {
+      "company": "Gilead Sciences",
+      "title": "Data Engineer",
+      "location": "India - Bengaluru",
+      "posted_on": "Posted Yesterday",
+      "req_id": "R0056793",
+      "apply_url": "https://gilead.wd1.myworkdayjobs.com/gileadcareers/job/India---Bengaluru/Commercial-Data-Engineer_R0056793",
+      "category": "IT / Systems / Analyst",
+      "experience_level": "Not specified",
       "type": "Other",
       "source": "Workday (direct)"
     },
