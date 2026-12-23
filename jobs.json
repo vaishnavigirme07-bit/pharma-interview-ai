@@ -1,7 +1,43 @@
 {
-  "generated_at": "2026-12-22T23:41:59.773278+00:00",
-  "total_jobs": 6,
+  "generated_at": "2026-12-23T05:07:22.635885+00:00",
+  "total_jobs": 9,
   "jobs": [
+    {
+      "company": "GSK",
+      "title": "Senior Principal Cloud Foundations Engineer",
+      "location": "Bengaluru Luxor North Tower",
+      "posted_on": "Posted Today",
+      "req_id": "449041",
+      "apply_url": "https://gsk.wd5.myworkdayjobs.com/GSKCareers/job/Bengaluru-Luxor-North-Tower/Senior-Principal-Cloud-Foundations-Engineer---GCP_449041",
+      "category": "Other",
+      "experience_level": "Senior",
+      "type": "Other",
+      "source": "Workday (direct)"
+    },
+    {
+      "company": "GSK",
+      "title": "Senior Principal Cloud Foundations Engineer – Automation",
+      "location": "Hyderabad Wework Krishe Emerald",
+      "posted_on": "Posted Today",
+      "req_id": "449037",
+      "apply_url": "https://gsk.wd5.myworkdayjobs.com/GSKCareers/job/Hyderabad-Wework-Krishe-Emerald/Senior-Principal-Cloud-Foundations-Engineer---Automation_449037",
+      "category": "Other",
+      "experience_level": "Senior",
+      "type": "Other",
+      "source": "Workday (direct)"
+    },
+    {
+      "company": "GSK",
+      "title": "Associate Director, Product Owner - WD Security, JLR & DMS",
+      "location": "Hyderabad Wework Krishe Emerald",
+      "posted_on": "Posted Today",
+      "req_id": "448826",
+      "apply_url": "https://gsk.wd5.myworkdayjobs.com/GSKCareers/job/Hyderabad-Wework-Krishe-Emerald/Associate-Director--Product-Owner---WD-Security--JLR---DMS_448826",
+      "category": "Other",
+      "experience_level": "Leadership (Manager+)",
+      "type": "Other",
+      "source": "Workday (direct)"
+    },
     {
       "company": "Syneos Health",
       "title": "Clinical Programmer II (DMSAS)",
