@@ -1,7 +1,19 @@
 {
-  "generated_at": "2026-12-23T13:15:41.261713+00:00",
-  "total_jobs": 4,
+  "generated_at": "2026-12-23T19:48:19.401561+00:00",
+  "total_jobs": 5,
   "jobs": [
+    {
+      "company": "Syneos Health",
+      "title": "Senior Architect- AI Enablement",
+      "location": "IND-Hyderabad-Hybrid",
+      "posted_on": "Posted Today",
+      "req_id": "25113565",
+      "apply_url": "https://syneoshealth.wd12.myworkdayjobs.com/Syneos_Health_External_Site/job/IND-Hyderabad-Hybrid/Senior-Architect--AI-Enablement_25113565-1",
+      "category": "Other",
+      "experience_level": "Senior",
+      "type": "Other",
+      "source": "Workday (direct)"
+    },
     {
       "company": "Syneos Health",
       "title": "Clinical Programmer II (DMSAS)",
