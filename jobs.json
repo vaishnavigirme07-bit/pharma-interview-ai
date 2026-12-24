@@ -1,43 +1,7 @@
 {
-  "generated_at": "2026-12-24T05:51:51.742235+00:00",
-  "total_jobs": 8,
+  "generated_at": "2026-12-24T13:25:31.267290+00:00",
+  "total_jobs": 3,
   "jobs": [
-    {
-      "company": "Fortrea",
-      "title": "Project Financial Analyst 1",
-      "location": "Bangalore",
-      "posted_on": "Posted Today",
-      "req_id": "265168",
-      "apply_url": "https://fortrea.wd1.myworkdayjobs.com/Fortrea/job/Bangalore/Project-Financial-Analyst-1_265168",
-      "category": "Other",
-      "experience_level": "Mid-level",
-      "type": "Other",
-      "source": "Workday (direct)"
-    },
-    {
-      "company": "Fortrea",
-      "title": "Associate Manager PSS",
-      "location": "Pune",
-      "posted_on": "Posted Yesterday",
-      "req_id": "267249",
-      "apply_url": "https://fortrea.wd1.myworkdayjobs.com/Fortrea/job/Pune/Associate-Manager-PSS_267249",
-      "category": "Other",
-      "experience_level": "Leadership (Manager+)",
-      "type": "Other",
-      "source": "Workday (direct)"
-    },
-    {
-      "company": "Fortrea",
-      "title": "Associate Manager PSS",
-      "location": "Pune",
-      "posted_on": "Posted Yesterday",
-      "req_id": "267245",
-      "apply_url": "https://fortrea.wd1.myworkdayjobs.com/Fortrea/job/Pune/Associate-Manager-PSS_267245",
-      "category": "Other",
-      "experience_level": "Leadership (Manager+)",
-      "type": "Other",
-      "source": "Workday (direct)"
-    },
     {
       "company": "Syneos Health",
       "title": "Accounts Payable Coordinator I",
@@ -66,35 +30,11 @@
       "company": "Syneos Health",
       "title": "Senior Architect- AI Enablement",
       "location": "IND-Hyderabad-Hybrid",
-      "posted_on": "Posted Today",
+      "posted_on": "Posted Yesterday",
       "req_id": "25113565",
       "apply_url": "https://syneoshealth.wd12.myworkdayjobs.com/Syneos_Health_External_Site/job/IND-Hyderabad-Hybrid/Senior-Architect--AI-Enablement_25113565-1",
       "category": "Other",
       "experience_level": "Senior",
-      "type": "Other",
-      "source": "Workday (direct)"
-    },
-    {
-      "company": "Syneos Health",
-      "title": "Clinical Programmer II (DMSAS)",
-      "location": "IND-Hyderabad-Hybrid",
-      "posted_on": "Posted Yesterday",
-      "req_id": "25113845",
-      "apply_url": "https://syneoshealth.wd12.myworkdayjobs.com/Syneos_Health_External_Site/job/IND-Hyderabad-Hybrid/Clinical-Programmer-II--DMSAS-_25113845",
-      "category": "Other",
-      "experience_level": "Not specified",
-      "type": "Other",
-      "source": "Workday (direct)"
-    },
-    {
-      "company": "Syneos Health",
-      "title": "Safety & PV Specialist ll",
-      "location": "IND-Pune",
-      "posted_on": "Posted Yesterday",
-      "req_id": "25115532",
-      "apply_url": "https://syneoshealth.wd12.myworkdayjobs.com/Syneos_Health_External_Site/job/IND-Pune/Safety---PV-Specialist-ll_25115532",
-      "category": "Other",
-      "experience_level": "Mid-level",
       "type": "Other",
       "source": "Workday (direct)"
     }
