@@ -1,43 +1,7 @@
 {
-  "generated_at": "2026-12-24T19:49:40.499403+00:00",
-  "total_jobs": 7,
+  "generated_at": "2026-12-24T23:57:09.114892+00:00",
+  "total_jobs": 4,
   "jobs": [
-    {
-      "company": "Gilead Sciences",
-      "title": "Director, IT",
-      "location": "India - Bengaluru",
-      "posted_on": "Posted Today",
-      "req_id": "R0057395",
-      "apply_url": "https://gilead.wd1.myworkdayjobs.com/gileadcareers/job/India---Bengaluru/Director--IT_R0057395",
-      "category": "Other",
-      "experience_level": "Leadership (Manager+)",
-      "type": "Other",
-      "source": "Workday (direct)"
-    },
-    {
-      "company": "Gilead Sciences",
-      "title": "Capability Based Planning and Execution Lead",
-      "location": "India - Bengaluru",
-      "posted_on": "Posted Today",
-      "req_id": "R0056860",
-      "apply_url": "https://gilead.wd1.myworkdayjobs.com/gileadcareers/job/India---Bengaluru/Capabality-Based-Planning-Excecution-Lead_R0056860",
-      "category": "Other",
-      "experience_level": "Senior",
-      "type": "Other",
-      "source": "Workday (direct)"
-    },
-    {
-      "company": "Gilead Sciences",
-      "title": "IT Enterprise Architecture Automation Data & AI Engineer",
-      "location": "India - Bengaluru",
-      "posted_on": "Posted Today",
-      "req_id": "R0056800",
-      "apply_url": "https://gilead.wd1.myworkdayjobs.com/gileadcareers/job/India---Bengaluru/IT-Enterprise-Architecture-Automation-Data---AI-Engineer_R0056800",
-      "category": "Other",
-      "experience_level": "Not specified",
-      "type": "Other",
-      "source": "Workday (direct)"
-    },
     {
       "company": "Syneos Health",
       "title": "Principal Engineer-Fullstack",
