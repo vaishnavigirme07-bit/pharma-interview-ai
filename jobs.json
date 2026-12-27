@@ -1,7 +1,31 @@
 {
-  "generated_at": "2026-12-27T08:22:10.504459+00:00",
-  "total_jobs": 4,
+  "generated_at": "2026-12-27T15:55:17.542026+00:00",
+  "total_jobs": 6,
   "jobs": [
+    {
+      "company": "Syneos Health",
+      "title": "Sr Engineer",
+      "location": "IND-Hyderabad-Hybrid",
+      "posted_on": "Posted Today",
+      "req_id": "25115280",
+      "apply_url": "https://syneoshealth.wd12.myworkdayjobs.com/Syneos_Health_External_Site/job/IND-Hyderabad-Hybrid/Sr-Engineer_25115280",
+      "category": "Other",
+      "experience_level": "Senior",
+      "type": "Other",
+      "source": "Workday (direct)"
+    },
+    {
+      "company": "Syneos Health",
+      "title": "Senior Full-Stack Engineer",
+      "location": "IND-Hyderabad-Hybrid",
+      "posted_on": "Posted Today",
+      "req_id": "25113576",
+      "apply_url": "https://syneoshealth.wd12.myworkdayjobs.com/Syneos_Health_External_Site/job/IND-Hyderabad-Hybrid/Senior-Full-Stack-Engineer_25113576-1",
+      "category": "Other",
+      "experience_level": "Senior",
+      "type": "Other",
+      "source": "Workday (direct)"
+    },
     {
       "company": "Syneos Health",
       "title": "Principal Engineer-Fullstack",
