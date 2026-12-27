@@ -1,7 +1,31 @@
 {
-  "generated_at": "2026-12-27T15:55:17.542026+00:00",
-  "total_jobs": 6,
+  "generated_at": "2026-12-27T20:26:16.667554+00:00",
+  "total_jobs": 8,
   "jobs": [
+    {
+      "company": "Syneos Health",
+      "title": "AI Evaluation Architect",
+      "location": "IND-Hyderabad-Hybrid",
+      "posted_on": "Posted Today",
+      "req_id": "25113572",
+      "apply_url": "https://syneoshealth.wd12.myworkdayjobs.com/Syneos_Health_External_Site/job/IND-Hyderabad-Hybrid/AI-Evaluation-Architect_25113572",
+      "category": "Other",
+      "experience_level": "Not specified",
+      "type": "Other",
+      "source": "Workday (direct)"
+    },
+    {
+      "company": "Syneos Health",
+      "title": "AIDLC & Reusable Assets Architect",
+      "location": "IND-Hyderabad-Hybrid",
+      "posted_on": "Posted Today",
+      "req_id": "25113570",
+      "apply_url": "https://syneoshealth.wd12.myworkdayjobs.com/Syneos_Health_External_Site/job/IND-Hyderabad-Hybrid/AIDLC---Reusable-Assets-Architect_25113570",
+      "category": "Other",
+      "experience_level": "Not specified",
+      "type": "Other",
+      "source": "Workday (direct)"
+    },
     {
       "company": "Syneos Health",
       "title": "Sr Engineer",
