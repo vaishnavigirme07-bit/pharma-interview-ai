@@ -1,43 +1,7 @@
 {
-  "generated_at": "2026-12-30T00:11:33.297581+00:00",
-  "total_jobs": 11,
+  "generated_at": "2026-12-30T07:40:58.116599+00:00",
+  "total_jobs": 8,
   "jobs": [
-    {
-      "company": "Sanofi",
-      "title": "Scientific Writer",
-      "location": "Hyderabad",
-      "posted_on": "Posted Yesterday",
-      "req_id": "R2881999",
-      "apply_url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Hyderabad/Scientific-Writer_R2881999",
-      "category": "Other",
-      "experience_level": "Not specified",
-      "type": "Other",
-      "source": "Workday (direct)"
-    },
-    {
-      "company": "Sanofi",
-      "title": "Analyst - Customer Facing Effectiveness",
-      "location": "Hyderabad",
-      "posted_on": "Posted Yesterday",
-      "req_id": "R2877786",
-      "apply_url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Hyderabad/Analyst---Customer-Facing-Effectiveness_R2877786",
-      "category": "Other",
-      "experience_level": "Mid-level",
-      "type": "Other",
-      "source": "Workday (direct)"
-    },
-    {
-      "company": "Sanofi",
-      "title": "Scientific Sales Executive",
-      "location": "Mumbai",
-      "posted_on": "Posted Yesterday",
-      "req_id": "R2884415",
-      "apply_url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Mumbai/Scientific-Sales-Executive_R2884415",
-      "category": "Other",
-      "experience_level": "Not specified",
-      "type": "Other",
-      "source": "Workday (direct)"
-    },
     {
       "company": "Syneos Health",
       "title": "Senior Full-Stack Engineer",
